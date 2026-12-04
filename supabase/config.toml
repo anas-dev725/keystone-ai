@@ -1,0 +1,20 @@
+project_id = "suupyjhfavhledfjnjma"
+
+[functions.get-twilio-token]
+verify_jwt = false
+
+[functions.twilio-voice]
+verify_jwt = false
+
+[functions.scrape-listings]
+verify_jwt = false
+
+[functions.ai-listing-match]
+verify_jwt = false
+
+[functions.process-call-insight]
+verify_jwt = false
+
+[functions.transcript-stream]
+verify_jwt = false
+
